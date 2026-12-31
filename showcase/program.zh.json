@@ -1,1 +1,29 @@
-{"schema":"sia.showcase/1","id":"SiaScreens","lang":"zh","title":"SiaScreens — 屏幕变化时截图","summary":"仅当屏幕变化时保存画面；阈值、间隔、格式与浏览器暂停均可配置。SiaGlobe.UI.Kit 外壳。","description":[{"title":"变化时截图","text":"分块比较判断屏幕是否变化。设置可调整阈值、暂停和截图间隔。"},{"title":"控制和托盘","text":"立即截图、开启或关闭采集、自动启动以及驻留托盘。"}],"features":["变化时截图","立即截图","浏览器时暂停","托盘","API"],"themes":["luma-1"]}
+{
+  "schema": "sia.showcase/1",
+  "id": "SiaScreens",
+  "lang": "zh",
+  "title": "SiaScreens — 屏幕变化时截图",
+  "summary": "仅当屏幕变化时保存画面；阈值、间隔、格式与浏览器暂停均可配置。SiaGlobe.UI.Kit 外壳。",
+  "description": [
+    {
+      "title": "变化时截图",
+      "text": "分块比较判断屏幕是否变化。设置可调整阈值、暂停和截图间隔。"
+    },
+    {
+      "title": "控制和托盘",
+      "text": "立即截图、开启或关闭采集、自动启动以及驻留托盘。"
+    }
+  ],
+  "features": [
+    "变化时截图",
+    "立即截图",
+    "浏览器时暂停",
+    "托盘",
+    "API"
+  ],
+  "themes": [
+    "luma-1"
+  ],
+  "repo": "https://github.com/SiaGlobe-dev/SiaScreens",
+  "releases_url": "https://github.com/SiaGlobe-dev/SiaScreens/releases"
+}

@@ -1,1 +1,29 @@
-{"schema":"sia.showcase/1","id":"SiaScreens","lang":"en","title":"SiaScreens — screenshots on change","summary":"Saves a frame only when the screen changes; threshold, interval, format and browser pause are configurable. SiaGlobe.UI.Kit shell.","description":[{"title":"Screenshots on change","text":"Tile comparison detects whether the screen changed. Settings control the threshold, pause and capture interval."},{"title":"Controls and tray","text":"Take a screenshot now, toggle capture, enable autostart and keep the app in the tray."}],"features":["Capture on change","Screenshot now","Browser pause","Tray","API"],"themes":["luma-1"]}
+{
+  "schema": "sia.showcase/1",
+  "id": "SiaScreens",
+  "lang": "en",
+  "title": "SiaScreens — screenshots on change",
+  "summary": "Saves a frame only when the screen changes; threshold, interval, format and browser pause are configurable. SiaGlobe.UI.Kit shell.",
+  "description": [
+    {
+      "title": "Screenshots on change",
+      "text": "Tile comparison detects whether the screen changed. Settings control the threshold, pause and capture interval."
+    },
+    {
+      "title": "Controls and tray",
+      "text": "Take a screenshot now, toggle capture, enable autostart and keep the app in the tray."
+    }
+  ],
+  "features": [
+    "Capture on change",
+    "Screenshot now",
+    "Browser pause",
+    "Tray",
+    "API"
+  ],
+  "themes": [
+    "luma-1"
+  ],
+  "repo": "https://github.com/SiaGlobe-dev/SiaScreens",
+  "releases_url": "https://github.com/SiaGlobe-dev/SiaScreens/releases"
+}
