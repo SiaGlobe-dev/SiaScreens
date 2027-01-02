@@ -152,7 +152,7 @@
     "msg.unknown_control_fmt": "unknown control: '{0}'",
     "msg.unknown_action_fmt": "unknown action: '{0}'",
     "msg.invalid_value_fmt": "invalid value for '{0}'",
-    "settings.update_missing": "SiaSetup-Utils-User.exe is missing from the bundle folder.",
+    "settings.update_missing": "SiaSetup.exe is missing from the bundle folder.",
     "tray.open": "Open SiaScreens",
     "tray.exit": "Exit",
     "tray.tooltip": "SiaScreens — screenshots on change",

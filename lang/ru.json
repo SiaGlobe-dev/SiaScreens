@@ -152,7 +152,7 @@
     "msg.unknown_control_fmt": "неизвестный контрол: '{0}'",
     "msg.unknown_action_fmt": "неизвестное действие: '{0}'",
     "msg.invalid_value_fmt": "недопустимое значение для «{0}»",
-    "settings.update_missing": "SiaSetup-Utils-User.exe не найден в папке комплекта.",
+    "settings.update_missing": "SiaSetup.exe не найден в папке комплекта.",
     "tray.open": "Открыть SiaScreens",
     "tray.exit": "Выход",
     "tray.tooltip": "SiaScreens — снимки экрана по изменениям",

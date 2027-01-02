@@ -152,7 +152,7 @@
     "msg.unknown_control_fmt": "未知控件：'{0}'",
     "msg.unknown_action_fmt": "未知操作：'{0}'",
     "msg.invalid_value_fmt": "“{0}”的值无效",
-    "settings.update_missing": "套件文件夹中缺少 SiaSetup-Utils-User.exe。",
+    "settings.update_missing": "套件文件夹中缺少 SiaSetup.exe。",
     "tray.open": "打开 SiaScreens",
     "tray.exit": "退出",
     "tray.tooltip": "SiaScreens — 屏幕变化时截图",

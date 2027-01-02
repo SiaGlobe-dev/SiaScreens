@@ -83,7 +83,7 @@ public sealed class ScreensProgramHost : ISiaProgramHost
 }
 internal static class Updates
 {
-    public static SiaGlobe.UI.Kit.Updates.SiaSetupLaunchResult TryOpen() => SiaGlobe.UI.Kit.Updates.SiaSetupLauncher.TryLaunch(AppContext.BaseDirectory, "SiaSetup-User-Utilities.exe");
+    public static SiaGlobe.UI.Kit.Updates.SiaSetupLaunchResult TryOpen() => SiaGlobe.UI.Kit.Updates.SiaSetupLauncher.TryLaunch(AppContext.BaseDirectory, "SiaSetup.exe");
 }
 
 public sealed class MainWindow : SiaShellWindow
